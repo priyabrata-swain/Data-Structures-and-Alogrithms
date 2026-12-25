@@ -1,0 +1,10 @@
+# Compiled files
+*.exe
+*.out
+*.o
+
+# IDE settings
+.vscode/
+
+# Ignore Template folder
+Template/
